@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Mishie Mangarateke — Business Systems Analyst & Full-Stack Developer based in South Africa. 19 PRDs, 2,770+ tests, POPIA-compliant systems, and production SaaS delivery." />
-  <meta name="keywords" content="Mishie Mangarateke, Mishie, Business Systems Analyst, BSA, Full-Stack Developer, South Africa, GamHR, POPIA, .NET, Azure, Requirements Elicitation, BPMN" />
+  <meta name="keywords" content="Mishie Mangarateke, Mishie, Business Systems Analyst, BSA, Full-Stack Developer, South Africa, POPIA, .NET, Azure, Requirements Elicitation, BPMN" />
   <meta name="author" content="Mishie Mangarateke" />
   <meta name="robots" content="index, follow" />
   <title>Mishie Mangarateke | Business Systems Analyst Portfolio</title>
@@ -228,10 +228,10 @@
             <div class="cls-attr">+ available : Bool&nbsp;&nbsp; = <em class="attr-true">true</em></div>
           </div>
           <div class="cls-body">
-            <div class="cls-method" data-tip="19 Product Requirements Documents produced for GamHR">+ analyseRequirements()&nbsp; : PRD[19]</div>
+            <div class="cls-method" data-tip="19 Product Requirements Documents produced">+ analyseRequirements()&nbsp; : PRD[19]</div>
             <div class="cls-method" data-tip="Business Process Modelling using BPMN 2.0 notation">+ mapProcesses()&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : BPMN</div>
             <div class="cls-method" data-tip=".NET 10 · C# · SQL Server · Azure Cloud">+ buildSystems()&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Application</div>
-            <div class="cls-method" data-tip="POPIA · SARS · BCEA — regulatory compliance built into GamHR">+ deliverCompliance()&nbsp;&nbsp; : Regulation</div>
+            <div class="cls-method" data-tip="POPIA · SARS · BCEA — regulatory compliance built into the design">+ deliverCompliance()&nbsp;&nbsp; : Regulation</div>
             <div class="cls-method" data-tip="End-to-end solution architecture and design">+ designSolutions()&nbsp;&nbsp;&nbsp;&nbsp; : Architecture</div>
           </div>
         </div>
@@ -270,16 +270,6 @@
             </div>
             <div class="sa-label">«delivered»</div>
           </div>
-        </div>
-
-        <!-- Stat source attribution -->
-        <div class="stat-source">
-          <span class="ss-pill">«source»</span>
-          <button class="ss-project" data-drill="projects">GamHR</button>
-          <span class="ss-sep">·</span>
-          <span class="ss-desc">HR &amp; Payroll SaaS</span>
-          <span class="ss-sep">·</span>
-          <a href="https://gamhr.co.za" target="_blank" rel="noopener" class="ss-url">gamhr.co.za ↗</a>
         </div>
 
         <!-- Education -->
@@ -389,26 +379,7 @@
         <h2 class="diag-title">«experience»</h2>
       </div>
 
-      <div class="seq-diagram" id="seq-1">
-        <div class="seq-context">Founder &amp; Developer · GamHR · Jan 2026 – present</div>
-        <div class="seq-frame">
-          <div class="seq-heads">
-            <div class="seq-ll-head">Mishie</div>
-            <div class="seq-ll-head">GamHR</div>
-            <div class="seq-ll-head">Zenowethu (customer)</div>
-          </div>
-          <div class="seq-body">
-            <div class="seq-messages" data-lifelines="3">
-              <div class="seq-msg" data-from="0" data-to="1"><span class="msg-txt">requirements and design</span></div>
-              <div class="seq-msg seq-msg--ret" data-from="1" data-to="0"><span class="msg-txt">19 PRDs scoped</span></div>
-              <div class="seq-msg" data-from="0" data-to="1"><span class="msg-txt">build &amp; test · 2,770+ tests</span></div>
-              <div class="seq-msg seq-msg--result" data-from="1" data-to="2"><span class="msg-txt">HR, payroll and compliance service</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="seq-diagram" id="seq-2" style="margin-top:3rem">
+      <div class="seq-diagram" id="seq-2">
         <div class="seq-context">BSA Assistant (Part-Time) · Mangam Resort · 2021 – 2022</div>
         <div class="seq-frame">
           <div class="seq-heads">
@@ -439,44 +410,6 @@
       </div>
 
       <div class="comp-grid">
-
-        <!-- GamHR -->
-        <div class="uml-comp">
-          <div class="comp-head">
-            <span class="comp-stereo">«component»</span>
-            <span class="comp-name">GamHR</span>
-            <span class="comp-icon" aria-hidden="true">⊞</span>
-          </div>
-          <div class="comp-carousel" data-project="gamhr">
-            <div class="car-track">
-              <div class="car-slide active"><img src="./images/projects/gamhr/gam1.png" alt="GamHR screenshot 1" loading="lazy"/></div>
-              <div class="car-slide"><img src="./images/projects/gamhr/gam2.png" alt="GamHR screenshot 2" loading="lazy"/></div>
-              <div class="car-slide"><img src="./images/projects/gamhr/gam3.png" alt="GamHR screenshot 3" loading="lazy"/></div>
-              <div class="car-slide"><img src="./images/projects/gamhr/gam4.png" alt="GamHR screenshot 4" loading="lazy"/></div>
-            </div>
-            <div class="car-ctrl">
-              <button class="car-prev" aria-label="Previous">‹</button>
-              <div class="car-dots">
-                <span class="car-dot active"></span><span class="car-dot"></span>
-                <span class="car-dot"></span><span class="car-dot"></span>
-              </div>
-              <button class="car-next" aria-label="Next">›</button>
-            </div>
-          </div>
-          <div class="comp-ifaces">
-            <div class="iface-p"><span class="ifb">○──</span>/payroll&emsp;<span class="ifb">○──</span>/compliance&emsp;<span class="ifb">○──</span>/employees</div>
-            <div class="iface-r"><span class="ifs">──○</span>.NET 10 + C#&emsp;<span class="ifs">──○</span>Azure + SQL&emsp;<span class="ifs">──○</span>POPIA · BCEA</div>
-          </div>
-          <div class="comp-bsa" id="bsa-gamhr" hidden>
-            <div class="bsa-r"><span class="bsa-l">PROBLEM</span><span>Manual HR processes with no compliance traceability across payroll, leave, and employee data</span></div>
-            <div class="bsa-r"><span class="bsa-l">SOLUTION</span><span>19 PRDs produced, 200+ RTM entries, RBAC model design, full regulatory mapping POPIA/SARS/BCEA</span></div>
-            <div class="bsa-r"><span class="bsa-l">OUTCOME</span><span>Production SaaS · .NET 10 + Azure · 2,770+ tests · 90% coverage · payroll 5 → 1 day</span></div>
-          </div>
-          <div class="comp-actions">
-            <button class="comp-btn comp-btn--bsa" data-bsa="bsa-gamhr">VIEW ANALYSIS ▶</button>
-            <a href="https://gamhr.co.za" target="_blank" rel="noopener" class="comp-btn comp-btn--live">gamhr.co.za ↗</a>
-          </div>
-        </div>
 
         <!-- Tenantree -->
         <div class="uml-comp">

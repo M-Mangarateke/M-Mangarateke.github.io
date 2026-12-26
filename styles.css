@@ -584,7 +584,6 @@ body.cursor-hover .cursor-ring { width: 36px; height: 36px; border-color: var(--
   height: 280px; display: flex; align-items: center; justify-content: center;
   border-bottom: 1px solid var(--border-dim);
 }
-.gamhr-bg { background: linear-gradient(135deg, #1a1005 0%, #0e2820 100%); }
 .nnaleboi-bg { background: linear-gradient(135deg, #0d1a26 0%, #1a0f0a 100%); }
 .cv-data { text-align: center; display: flex; flex-direction: column; gap: 0.3rem; }
 .cvd-tag {
